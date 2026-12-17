@@ -1,0 +1,668 @@
+[
+ {
+  "file": "web/hero/hero-interior-berber-16x9.jpg",
+  "section": "hero",
+  "label": "Bright interior with Berber rug (real photo)",
+  "size": "2000x1125"
+ },
+ {
+  "file": "web/hero/hero-interior-berber-mobile-4x5.jpg",
+  "section": "hero",
+  "label": "Same, portrait for mobile",
+  "size": "1600x2000"
+ },
+ {
+  "file": "web/hero/banner-dhurrie-D-53-zigzag.jpg",
+  "section": "hero",
+  "label": "Dhurrie D-53 zigzag, full-width banner",
+  "size": "2000x1330"
+ },
+ {
+  "file": "web/hero/banner-dhurrie-D-38-lattice.jpg",
+  "section": "hero",
+  "label": "Dhurrie D-38 diamond lattice, full-width banner",
+  "size": "2000x1517"
+ },
+ {
+  "file": "web/hero/hero-pool-villa.jpg",
+  "section": "hero",
+  "label": "Pool villa living room (brochure cover)",
+  "size": "900x1195"
+ },
+ {
+  "file": "web/interiors/interior-164.jpg",
+  "section": "interiors",
+  "label": "Corridor with runner",
+  "size": "1600x2000"
+ },
+ {
+  "file": "web/interiors/interior-189.jpg",
+  "section": "interiors",
+  "label": "Living room with Berber rug",
+  "size": "1600x2000"
+ },
+ {
+  "file": "web/interiors/interior-223.jpg",
+  "section": "interiors",
+  "label": "Study with Beni Ourain style rug",
+  "size": "1600x2000"
+ },
+ {
+  "file": "web/interiors/interior-i02.jpg",
+  "section": "interiors",
+  "label": "Guest room with ikat runner",
+  "size": "1080x1350"
+ },
+ {
+  "file": "web/interiors/interior-i15.jpg",
+  "section": "interiors",
+  "label": "Stair landing with ikat runner",
+  "size": "1080x1350"
+ },
+ {
+  "file": "web/berber/B-04.jpg",
+  "section": "berber",
+  "label": "B-04 Colour block stripes, multicolour",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-05.jpg",
+  "section": "berber",
+  "label": "B-05 Abstract lines, terracotta and cream",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-06.jpg",
+  "section": "berber",
+  "label": "B-06 Ribbons, green and purple on cream",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-07.jpg",
+  "section": "berber",
+  "label": "B-07 Carved relief lines, ivory",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-08.jpg",
+  "section": "berber",
+  "label": "B-08 Carved relief blocks, cream",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-09.jpg",
+  "section": "berber",
+  "label": "B-09 Saffron with tonal diamonds",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-10.jpg",
+  "section": "berber",
+  "label": "B-10 Carved relief grid, ivory",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-11.jpg",
+  "section": "berber",
+  "label": "B-11 Black grid on cream",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-12.jpg",
+  "section": "berber",
+  "label": "B-12 Black dots on cream",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-13.jpg",
+  "section": "berber",
+  "label": "B-13 Diamonds and dots, pink and black",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-14.jpg",
+  "section": "berber",
+  "label": "B-14 Azilal motifs, multicolour",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-15.jpg",
+  "section": "berber",
+  "label": "B-15 Carved relief waves, ivory",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-16.jpg",
+  "section": "berber",
+  "label": "B-16 Carved relief stones, ivory",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-17.jpg",
+  "section": "berber",
+  "label": "B-17 Honeycomb relief, cream",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-18.jpg",
+  "section": "berber",
+  "label": "B-18 Ochre lines on cream",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-19.jpg",
+  "section": "berber",
+  "label": "B-19 Saffron, plain deep pile",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-20.jpg",
+  "section": "berber",
+  "label": "B-20 Tonal relief, natural beige",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-21.jpg",
+  "section": "berber",
+  "label": "B-21 Sage green, tonal relief",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-22.jpg",
+  "section": "berber",
+  "label": "B-22 Carved relief panels, ivory",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-23.jpg",
+  "section": "berber",
+  "label": "B-23 Cream motifs on brown",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-24.jpg",
+  "section": "berber",
+  "label": "B-24 Azilal motifs, pink and blue on cream",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-25.jpg",
+  "section": "berber",
+  "label": "B-25 Tonal panels, beige",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-26.jpg",
+  "section": "berber",
+  "label": "B-26 Multicolour dots on cream",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-27.jpg",
+  "section": "berber",
+  "label": "B-27 Mixed fibres, ochre and grey",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-28.jpg",
+  "section": "berber",
+  "label": "B-28 Patchwork blocks, black, brown and cream",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-29.jpg",
+  "section": "berber",
+  "label": "B-29 Beni Ourain diamonds, black on cream",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-30.jpg",
+  "section": "berber",
+  "label": "B-30 Diamond lattice, black on cream",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-31.jpg",
+  "section": "berber",
+  "label": "B-31 Carved diamond relief, ivory",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-32.jpg",
+  "section": "berber",
+  "label": "B-32 Relief panels with stripes, cream",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-33.jpg",
+  "section": "berber",
+  "label": "B-33 Pink lines on cobalt blue",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-34.jpg",
+  "section": "berber",
+  "label": "B-34 Pink abstract on cream",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-35.jpg",
+  "section": "berber",
+  "label": "B-35 Ochre with zigzag borders",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-36.jpg",
+  "section": "berber",
+  "label": "B-36 Striped centre with zigzag borders, brown and cream",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-37.jpg",
+  "section": "berber",
+  "label": "B-37 Turquoise with tonal diamonds",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/berber/B-38.jpg",
+  "section": "berber",
+  "label": "B-38 Mint melange with tonal diamonds",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/dhurrie/D-38.jpg",
+  "section": "dhurrie",
+  "label": "D-38 Diamond lattice with Greek key border, indigo and white",
+  "size": "2000x1517"
+ },
+ {
+  "file": "web/dhurrie/D-39.jpg",
+  "section": "dhurrie",
+  "label": "D-39 Branch motifs with Greek key border, indigo",
+  "size": "2000x1359"
+ },
+ {
+  "file": "web/dhurrie/D-40.jpg",
+  "section": "dhurrie",
+  "label": "D-40 Moroccan trellis, indigo",
+  "size": "2000x1599"
+ },
+ {
+  "file": "web/dhurrie/D-41.jpg",
+  "section": "dhurrie",
+  "label": "D-41 Meander, sand and grey",
+  "size": "2000x1346"
+ },
+ {
+  "file": "web/dhurrie/D-42.jpg",
+  "section": "dhurrie",
+  "label": "D-42 Floral lattice, blue and sand",
+  "size": "2000x1519"
+ },
+ {
+  "file": "web/dhurrie/D-43.jpg",
+  "section": "dhurrie",
+  "label": "D-43 Runner stripes, rust and sand",
+  "size": "532x2000"
+ },
+ {
+  "file": "web/dhurrie/D-44.jpg",
+  "section": "dhurrie",
+  "label": "D-44 Small motifs with border, beige",
+  "size": "2000x1404"
+ },
+ {
+  "file": "web/dhurrie/D-45.jpg",
+  "section": "dhurrie",
+  "label": "D-45 Ikat arrows, red and blue",
+  "size": "2000x1361"
+ },
+ {
+  "file": "web/dhurrie/D-46.jpg",
+  "section": "dhurrie",
+  "label": "D-46 Geometric outline, terracotta on beige",
+  "size": "2000x1259"
+ },
+ {
+  "file": "web/dhurrie/D-47.jpg",
+  "section": "dhurrie",
+  "label": "D-47 Cross with dots, indigo",
+  "size": "2000x1273"
+ },
+ {
+  "file": "web/dhurrie/D-48.jpg",
+  "section": "dhurrie",
+  "label": "D-48 Folk florals, red with navy border",
+  "size": "1402x2000"
+ },
+ {
+  "file": "web/dhurrie/D-49.jpg",
+  "section": "dhurrie",
+  "label": "D-49 Stripes, indigo and white",
+  "size": "2000x1579"
+ },
+ {
+  "file": "web/dhurrie/D-50.jpg",
+  "section": "dhurrie",
+  "label": "D-50 Stripes, red and white",
+  "size": "2000x1459"
+ },
+ {
+  "file": "web/dhurrie/D-51.jpg",
+  "section": "dhurrie",
+  "label": "D-51 Stripes, turquoise and pink",
+  "size": "1167x2000"
+ },
+ {
+  "file": "web/dhurrie/D-52.jpg",
+  "section": "dhurrie",
+  "label": "D-52 Star lattice, indigo and white",
+  "size": "2000x1476"
+ },
+ {
+  "file": "web/dhurrie/D-53.jpg",
+  "section": "dhurrie",
+  "label": "D-53 Zigzag, sky blue and indigo",
+  "size": "2000x1609"
+ },
+ {
+  "file": "web/dhurrie/D-54.jpg",
+  "section": "dhurrie",
+  "label": "D-54 Stepped motifs, brown and cream",
+  "size": "2000x1445"
+ },
+ {
+  "file": "web/dhurrie/D-55.jpg",
+  "section": "dhurrie",
+  "label": "D-55 Daisies, brown and cream",
+  "size": "2000x1537"
+ },
+ {
+  "file": "web/dhurrie/D-56.jpg",
+  "section": "dhurrie",
+  "label": "D-56 Stripes with motifs, red and blue",
+  "size": "2000x1492"
+ },
+ {
+  "file": "web/dhurrie/D-57.jpg",
+  "section": "dhurrie",
+  "label": "D-57 Stripes with motifs, indigo and white",
+  "size": "2000x1607"
+ },
+ {
+  "file": "web/dhurrie/D-58.jpg",
+  "section": "dhurrie",
+  "label": "D-58 Leaves, pale blue",
+  "size": "2000x1451"
+ },
+ {
+  "file": "web/dhurrie/D-59.jpg",
+  "section": "dhurrie",
+  "label": "D-59 Diamond tiles, pale blue and navy",
+  "size": "2000x1607"
+ },
+ {
+  "file": "web/dhurrie/D-60.jpg",
+  "section": "dhurrie",
+  "label": "D-60 Florets, indigo",
+  "size": "2000x1588"
+ },
+ {
+  "file": "web/dhurrie/D-61.jpg",
+  "section": "dhurrie",
+  "label": "D-61 Paisley, navy and cream",
+  "size": "2000x1439"
+ },
+ {
+  "file": "web/dhurrie/D-62.jpg",
+  "section": "dhurrie",
+  "label": "D-62 Ornament with Greek key, navy and white",
+  "size": "2000x1543"
+ },
+ {
+  "file": "web/dhurrie/D-63.jpg",
+  "section": "dhurrie",
+  "label": "D-63 Motifs with Greek key, sand and navy",
+  "size": "2000x1524"
+ },
+ {
+  "file": "web/dhurrie/D-64.jpg",
+  "section": "dhurrie",
+  "label": "D-64 Stripes, green and pink",
+  "size": "1504x1867"
+ },
+ {
+  "file": "web/dhurrie/D-65.jpg",
+  "section": "dhurrie",
+  "label": "D-65 Trellis with Greek key, sky blue",
+  "size": "2000x1428"
+ },
+ {
+  "file": "web/dhurrie/D-66.jpg",
+  "section": "dhurrie",
+  "label": "D-66 Diamonds, green and white",
+  "size": "2000x1428"
+ },
+ {
+  "file": "web/dhurrie/D-67.jpg",
+  "section": "dhurrie",
+  "label": "D-67 Small diamonds, red",
+  "size": "2000x1302"
+ },
+ {
+  "file": "web/dhurrie/D-68.jpg",
+  "section": "dhurrie",
+  "label": "D-68 Stripes, burgundy and white",
+  "size": "2000x1525"
+ },
+ {
+  "file": "web/dhurrie/D-69.jpg",
+  "section": "dhurrie",
+  "label": "D-69 Dot rows, indigo",
+  "size": "2000x1628"
+ },
+ {
+  "file": "web/jute/J-01.jpg",
+  "section": "jute",
+  "label": "J-01 Braided jute, bleached natural",
+  "size": "1297x2000"
+ },
+ {
+  "file": "web/jute/J-02.jpg",
+  "section": "jute",
+  "label": "J-02 Looped jute with Berber motifs, beige and black",
+  "size": "2000x1368"
+ },
+ {
+  "file": "web/jute/bleach-detail.jpg",
+  "section": "jute",
+  "label": "Jute close-up",
+  "size": "1600x2000"
+ },
+ {
+  "file": "web/jute/lines-detail.jpg",
+  "section": "jute",
+  "label": "Jute close-up",
+  "size": "1600x2000"
+ },
+ {
+  "file": "web/lifestyle/interiors/bazen.jpg",
+  "section": "lifestyle-interiors",
+  "label": "Modern Croatian interior",
+  "size": "900x1195"
+ },
+ {
+  "file": "web/lifestyle/interiors/berber-detalj.jpg",
+  "section": "lifestyle-interiors",
+  "label": "Modern Croatian interior",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/lifestyle/interiors/berber-stan.jpg",
+  "section": "lifestyle-interiors",
+  "label": "Modern Croatian interior",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/lifestyle/interiors/hodnik2.jpg",
+  "section": "lifestyle-interiors",
+  "label": "Modern Croatian interior",
+  "size": "900x1195"
+ },
+ {
+  "file": "web/lifestyle/interiors/hvar.jpg",
+  "section": "lifestyle-interiors",
+  "label": "Modern Croatian interior",
+  "size": "900x1195"
+ },
+ {
+  "file": "web/lifestyle/interiors/kamena.jpg",
+  "section": "lifestyle-interiors",
+  "label": "Modern Croatian interior",
+  "size": "900x1195"
+ },
+ {
+  "file": "web/lifestyle/interiors/kuhinja.jpg",
+  "section": "lifestyle-interiors",
+  "label": "Modern Croatian interior",
+  "size": "900x1195"
+ },
+ {
+  "file": "web/lifestyle/interiors/pruge-salon.jpg",
+  "section": "lifestyle-interiors",
+  "label": "Modern Croatian interior",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/lifestyle/interiors/soba2.jpg",
+  "section": "lifestyle-interiors",
+  "label": "Modern Croatian interior",
+  "size": "900x1195"
+ },
+ {
+  "file": "web/lifestyle/interiors/ulaz.jpg",
+  "section": "lifestyle-interiors",
+  "label": "Modern Croatian interior",
+  "size": "900x1195"
+ },
+ {
+  "file": "web/lifestyle/interiors/zagreb.jpg",
+  "section": "lifestyle-interiors",
+  "label": "Modern Croatian interior",
+  "size": "900x1195"
+ },
+ {
+  "file": "web/lifestyle/craft/r-atlas-tkalje.jpg",
+  "section": "lifestyle-craft",
+  "label": "Workshop / library scene",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/lifestyle/craft/r-indigo.jpg",
+  "section": "lifestyle-craft",
+  "label": "Workshop / library scene",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/lifestyle/craft/r-indija-tkalac.jpg",
+  "section": "lifestyle-craft",
+  "label": "Workshop / library scene",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/lifestyle/craft/r-indija-tkalja.jpg",
+  "section": "lifestyle-craft",
+  "label": "Workshop / library scene",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/lifestyle/craft/r-ruke.jpg",
+  "section": "lifestyle-craft",
+  "label": "Workshop / library scene",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/lifestyle/craft/r-susenje.jpg",
+  "section": "lifestyle-craft",
+  "label": "Workshop / library scene",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/lifestyle/craft/s-atelje.jpg",
+  "section": "lifestyle-craft",
+  "label": "Workshop / library scene",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/lifestyle/craft/s-hrpa.jpg",
+  "section": "lifestyle-craft",
+  "label": "Workshop / library scene",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/lifestyle/craft/s-kosara.jpg",
+  "section": "lifestyle-craft",
+  "label": "Workshop / library scene",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/lifestyle/craft/s-police.jpg",
+  "section": "lifestyle-craft",
+  "label": "Workshop / library scene",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/lifestyle/craft/s-postolje.jpg",
+  "section": "lifestyle-craft",
+  "label": "Workshop / library scene",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/lifestyle/craft/s-slojevi.jpg",
+  "section": "lifestyle-craft",
+  "label": "Workshop / library scene",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/lifestyle/craft/b-beni.jpg",
+  "section": "lifestyle-craft",
+  "label": "Berber close-up / dyes / weaver",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/lifestyle/craft/b-azilal.jpg",
+  "section": "lifestyle-craft",
+  "label": "Berber close-up / dyes / weaver",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/lifestyle/craft/b-vuna.jpg",
+  "section": "lifestyle-craft",
+  "label": "Berber close-up / dyes / weaver",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/lifestyle/craft/ls-boje.jpg",
+  "section": "lifestyle-craft",
+  "label": "Berber close-up / dyes / weaver",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/lifestyle/craft/ls-tkalja.jpg",
+  "section": "lifestyle-craft",
+  "label": "Berber close-up / dyes / weaver",
+  "size": "900x1200"
+ },
+ {
+  "file": "web/brand/azd-monogram-indigo.jpg",
+  "section": "brand",
+  "label": "AZD monogram",
+  "size": "1080x1080"
+ },
+ {
+  "file": "web/brand/azd-monogram-sand.jpg",
+  "section": "brand",
+  "label": "AZD monogram",
+  "size": "1080x1080"
+ }
+]
